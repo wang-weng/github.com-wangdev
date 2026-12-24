@@ -22,7 +22,7 @@ An ESP32-based monitoring system that measures temperature and humidity using a 
 
 **Technologies:** ESP32, Arduino C++, DHT22, LCD I2C, Wokwi.
 
-[View Project on GitHub](PASTE_YOUR_PROJECT_REPOSITORY_LINK_HERE)
+[View Project on GitHub](https://wokwi.com/projects/484260401715451905)
 
 ## 📚 Currently Learning
 
